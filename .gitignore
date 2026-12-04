@@ -10,6 +10,9 @@
 /.claude
 /AGENTS.md
 /CLAUDE.md
+/.mcp.json
+/boost.json
+/opencode.json
 /.codex
 /.cursor/
 /.idea
